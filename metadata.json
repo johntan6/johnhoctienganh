@@ -1,0 +1,8 @@
+{
+  "name": "JoyEnglish - Học Tiếng Anh Cho Bé 3-5 Tuổi",
+  "description": "Ứng dụng tương tác thông minh dạy tiếng Anh cho trẻ mầm non thông qua trò chơi âm thanh, phát âm chuẩn của cô Jenny, phần thưởng sticker ngẫu nhiên, bảng xếp hạng thi đua và báo cáo tiến độ chi tiết hàng tuần dành riêng cho phụ huynh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
